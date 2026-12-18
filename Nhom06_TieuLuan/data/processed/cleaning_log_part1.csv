@@ -1,0 +1,7 @@
+﻿step,rows_before,rows_after,rows_removed,action,reason
+Missing – core fields,52955,52924,31,,
+Missing – coupon fields,52924,52924,0,,
+Duplicates – exact rows,52924,52924,0,,
+Data types – standardization,52924,52924,0,,
+Outliers – IQR flags,52924,52924,0,"Gắn cờ IQR cho số lượng, đơn giá và phí giao hàng",Giữ lại các giao dịch lớn có thể hợp lệ
+Merge – OPM holiday calendar,52924,52924,0,,
